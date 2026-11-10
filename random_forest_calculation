@@ -1,6 +1,6 @@
-library(vcfR)
-library(caret)
-library(randomForest)
+library(vcfR) # version 1.15.0
+library(caret) # version 7.0-1
+library(randomForest) # version 4.7-1.2
 
 set.seed(12345)
 
