@@ -8,12 +8,9 @@ This repository contains scripts used for:
 2. Insertion genotype assignment.
 3. Random forest validation analyses.
 
-Primary sequence resources, graph files, copy-number estimates and genotype datasets are archived under Zenodo DOI XXXX.
+Primary sequence resources, graph-derived vcf, copy-number estimates and genotype datasets are archived under Zenodo DOI 10.5281/zenodo.24202503
 
-Long-read haplotypes were assembled from haplotagged ONT reads using PEPPER and Flye as described in the manuscript. GeneToCN was executed using diagnostic junction kmers supplied in diagnostic_kmers.fa. LD statistics were calculated using PLINK v1.9.
-
-
-
+Long-read haplotypes were assembled from haplotagged ONT reads using PEPPER and Flye as described in the manuscript. LD statistics were calculated using PLINK v1.9.
 
 CN_exclusion_threshold_selection.R
 Identifies homozygous and heterozygous CN intervals by maximizing Hardy-Weinberg equilibrium. Produces thresholds used for genotype assignment.
