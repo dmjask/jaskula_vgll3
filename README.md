@@ -1,5 +1,6 @@
 # jaskula_vgll3
-Code and scripts for vgll3 manuscript
+Code and scripts for manuscript on LTR retrotransposon upstream of vgll3
+DOI: 
 
 
 This repository contains scripts used for:
